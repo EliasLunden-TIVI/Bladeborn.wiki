@@ -6,7 +6,7 @@
 ![Heartstone](https://github.com/user-attachments/assets/21b83bbe-adcd-463c-a21e-0390038fb4da)
 
 
-_"Health is the general condition and vitality of a living creature or organism. For one to keep their health up they must consume nutrients and water._
+_"Health is the general condition and vitality of a living creature or organism. For one to keep their health up they must consume nutrients, water and avoid physical and mental hazards such as great falls or temperature. If ones Health is in good shape, their capabilities also strengthen. Increasing their ability to thrive in their environment and nature._
 ***
 
 - The players health is measured by the `Health bar` displaying the players `health` at all times.
@@ -26,4 +26,10 @@ _"Cooking is the act of preparing and producing foodstuffs and other edibles int
 
 - Consuming cooked `food` returns higher `food` and `water` yield and other `buffs` to aid in your adventure.
 
+- Cooking requires a `"Primary"` and a `"Secondary"` dish or ingredient. 
+> I:E Water + Carrot = Carrot Stew
+- Some recipes require items such as cooking oil or water to produce different meals.
+> I:E Pork Belly + Cooking Oil = Fried Gut
+- While cooking you can add `"Tertiary"` and `"Quaternary"` ingredients. The latter being the "Special" ingredient like spices or additives.
+> I:E Beef Steak + Wild Potatoes + Wild Onion + Garlic Oil = Garlic seasoned steak root mix 
 
