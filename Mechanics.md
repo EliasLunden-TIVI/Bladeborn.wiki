@@ -11,6 +11,7 @@ _"Health is the general condition and vitality of a living creature or organism.
 
 - The players health is measured by the `Health bar` displaying the players `health` at all times.
 - The player can raise their `health` by consuming `food`, `healing` items or `resting`.
+- The `World` affects the player's `health` and `status`. I:E Rain, Low Temperatures, and environmental hazards.
 ## Cooking
 
 >[!WARNING]
@@ -32,4 +33,6 @@ _"Cooking is the act of preparing and producing foodstuffs and other edibles int
 > I:E Pork Belly + Cooking Oil = Fried Gut
 - While cooking you can add `"Tertiary"` and `"Quaternary"` ingredients. The latter being the "Special" ingredient like spices or additives.
 > I:E Beef Steak + Wild Potatoes + Wild Onion + Garlic Oil = Garlic seasoned steak root mix 
+
+***
 
