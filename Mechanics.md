@@ -1,4 +1,4 @@
-## Health and status
+# Health and status
 
 >[!WARNING]
 > This section is W.I.P! All included resources are subject to change!
@@ -13,7 +13,7 @@ _"Health is the general condition and vitality of a living creature or organism.
 - The player can raise their `health` by consuming `food`, `healing` items or `resting`.
 - The `World` affects the player's `health` and `status`. I:E Rain, Low Temperatures, and environmental hazards.
 
-## Combat & Gear
+# Combat & Gear
 
 [Image_Goes_Here]
 
@@ -24,7 +24,7 @@ _"Combat is the act of fighting for ones survival and life, usually in a confron
 ### Gear
 
 
-## Cooking
+# Cooking
 
 >[!WARNING]
 > This section is W.I.P! All included resources are subject to change!
