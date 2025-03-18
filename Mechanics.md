@@ -27,7 +27,7 @@ _"Combat is the act of fighting for ones survival and life, usually in a confron
 
 ## Weapons
 
-[Image_Goes_Here]
+![Sword](https://github.com/user-attachments/assets/c9da323e-11c5-4438-badf-512e08945557)
 
 ### Daggers
 
@@ -62,7 +62,14 @@ _"Long pole-arm that lets hunters attack prey from a reasonably safe distance."_
 
 ### Maces
 
+![Mace](https://github.com/user-attachments/assets/63713c70-bb38-444e-a180-09f98caaa286)
+
+**Knightly Mace**
+_"A heavy mace used by knights. Durable and versatile."_
+
 ### Ranged
+
+![Bow](https://github.com/user-attachments/assets/c6a6798a-b24d-418c-aa27-dbb815c919ac)
 
 ## Gear
 
@@ -92,6 +99,8 @@ _"Cooking is the act of preparing and producing foodstuffs and other edibles int
 > I:E Pork Belly + Cooking Oil = Fried Gut
 - While cooking you can add `"Tertiary"` and `"Quaternary"` ingredients. The latter being the "Special" ingredient like spices or additives.
 > I:E Beef Steak + Wild Potatoes + Wild Onion + Garlic Oil = Garlic seasoned steak root mix 
+
+![Cooking](https://github.com/user-attachments/assets/f0901496-8618-4f3b-9cc3-2b2a29eec720)
 
 ***
 
