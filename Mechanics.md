@@ -12,6 +12,18 @@ _"Health is the general condition and vitality of a living creature or organism.
 - The players health is measured by the `Health bar` displaying the players `health` at all times.
 - The player can raise their `health` by consuming `food`, `healing` items or `resting`.
 - The `World` affects the player's `health` and `status`. I:E Rain, Low Temperatures, and environmental hazards.
+
+## Combat & Gear
+
+[Image_Goes_Here]
+
+_"Combat is the act of fighting for ones survival and life, usually in a confrontation between an hostile creature or human crooks"_
+
+### Weapons
+
+### Gear
+
+
 ## Cooking
 
 >[!WARNING]
