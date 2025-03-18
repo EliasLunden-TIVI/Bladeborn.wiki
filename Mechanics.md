@@ -19,9 +19,44 @@ _"Health is the general condition and vitality of a living creature or organism.
 
 _"Combat is the act of fighting for ones survival and life, usually in a confrontation between an hostile creature or human crooks"_
 
-### Weapons
+## Weapons
 
-### Gear
+### Daggers
+
+**Lost dagger**
+
+_An rusty, forgotten copper blade. Has a uneven, bumpy blade. Seems like nobody has came back for it._
+
+### Swords
+
+**Copper Blade**
+_The most popular option for self defense within peasants living in the kingdom. Cheap and uncomfortable to field._
+### Long-Swords
+
+**Charge Sword**
+
+_"Heavy weight sword used by soldiers when charging into the enemy while on horseback. Two-handed and effective"_
+### Axes
+
+**Timber hatchet**
+
+_A light ax designed for cutting firewood. Favoured by labourers around the kingdom for its ruggednes._
+
+**Butcher's blade**
+
+_"A ax like butchering blade. Intended for hacking meat and bones off fresh game. Any flesh."_
+
+### Pole-arms
+
+**Huntsman Spear**
+
+_"Long pole-arm that lets hunters attack prey from a reasonably safe distance."_
+
+### Maces
+
+### Ranged
+
+## Gear
 
 
 # Cooking
