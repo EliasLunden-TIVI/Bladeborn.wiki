@@ -14,10 +14,16 @@ _"Health is the general condition and vitality of a living creature or organism.
 - The `World` affects the player's `health` and `status`. I:E Rain, Low Temperatures, and environmental hazards.
 
 # Combat & Gear
-
+>[!WARNING]
+> This section is W.I.P! All included resources are subject to change!
 [Image_Goes_Here]
 
 _"Combat is the act of fighting for ones survival and life, usually in a confrontation between an hostile creature or human crooks"_
+
+***
+
+>[!NOTE]
+> Bellow all different classes of weapons and their sub-classes are listed by their charecteristics. Mainly by Blunt weapons and Sharp Weapons
 
 ## Weapons
 
