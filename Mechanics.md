@@ -21,6 +21,8 @@ _"Combat is the act of fighting for ones survival and life, usually in a confron
 
 ## Weapons
 
+[Image_Goes_Here]
+
 ### Daggers
 
 **Lost dagger**
@@ -58,7 +60,11 @@ _"Long pole-arm that lets hunters attack prey from a reasonably safe distance."_
 
 ## Gear
 
+[Image_Goes_Here]
 
+## Clothing
+
+## Armor
 # Cooking
 
 >[!WARNING]
